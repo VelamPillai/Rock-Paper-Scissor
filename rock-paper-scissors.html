@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissors</title>
+  </head>
+  <body>
+    <h1>
+      Rock paper Scissors
+    </h1>
+    <button onClick="
+    rock = true;
+    if(rock){
+        let userSelection = 3;
+        computerOption = Math.floor(Math.random()*3)+1;
+        if(computerOption === 1){
+          console.log('computer won the game');
+        }
+        else if(computerOption === 2){
+          console.log('you won the game')
+        }
+        else{
+          console.log('game is draw');
+        }
+
+      }
+
+
+
+    ">
+      Rock
+    </button >
+    <button onClick="
+    paper=true;
+    if(paper){
+        let userSelection = 1;
+        computerOption = Math.floor(Math.random()*3)+1;
+        if(computerOption === 2){
+          console.log('computer won the game')
+        }
+        else if(computerOption === 3){
+          console.log('you won the game')
+        }
+        else{
+          console.log('game is draw');
+        }
+
+      }
+    ">
+      Paper
+    </button>
+    <button onClick="scissors=true;
+      if(scissors){
+        let userSelection = 2;
+        computerOption = Math.floor(Math.random()*3)+1;
+        if(computerOption === 3){
+          console.log('computer won the game')
+        }
+        else if(computerOption === 1){
+          console.log('you won the game')
+        }
+        else{
+          console.log('game is draw');
+        }
+
+      }
+
+      ">
+      Scissors
+    </button>
+
+    <button onClick="
+     rock = false;
+       paper = false;
+       scissors = false;
+    ">play</button>
+    <script>
+      let rock = false;
+      let paper = false;
+      let scissors = false;
+      let computerOption = 0;
+
+
+    </script>
+  </body>
+</html>
